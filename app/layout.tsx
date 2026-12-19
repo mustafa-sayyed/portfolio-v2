@@ -17,18 +17,18 @@ export const metadata: Metadata = {
 	title: "Mustafa Sayyed - Full Stack Developer",
 	description:
 		"Hey, I'm Mustafa Sayyed. I build scalable web apps, backend systems, and AI-powered tools. 20 • Full Stack Developer • Open Source Contributor.",
-	metadataBase: new URL("https://mustafasayyed.dev"),
+	metadataBase: new URL("https://mustafasayyed.tech"),
 	openGraph: {
 		title: "Mustafa Sayyed - Full Stack Developer",
 		description:
 			"I build scalable web apps, backend systems, and AI-powered tools.",
-		url: "https://mustafasayyed.dev",
+		url: "https://mustafasayyed.tech",
 		siteName: "Mustafa Sayyed",
 		type: "website",
 		locale: "en_US",
 		images: [
 			{
-				url: "https://mustafasayyed.dev/og.png",
+				url: "https://mustafasayyed.tech/og.png",
 				width: 1200,
 				height: 630,
 				alt: "Mustafa Sayyed - Full Stack Developer",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
 		title: "Mustafa Sayyed - Full Stack Developer",
 		description:
 			"I build scalable web apps, backend systems, and AI-powered tools.",
-		images: "https://mustafasayyed.dev/og.png",
-		site: "https://mustafasayyed.dev",
+		images: "https://mustafasayyed.tech/og.png",
+		site: "https://mustafasayyed.tech",
 		creator: "@_sayyed_mustafa",
 	},
 	robots: {

@@ -15,7 +15,7 @@ Right now, I'm building [getissues](https://getissues.tech) - an AI-powered plat
 
 ## Visit
 
-Live at [mustafasayyed.dev](https://mustafasayyed.dev)
+Live at [mustafasayyed.tech](https://mustafasayyed.tech)
 
 ## Connect
 

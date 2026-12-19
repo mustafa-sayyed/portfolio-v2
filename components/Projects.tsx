@@ -91,7 +91,7 @@ const projects = [
 		image: "/projects/openmaintainer.png",
 		imageAlt: "OpenMaintainer dashboard preview",
 		links: [
-			{ link: "https://openmaintainer.mustafasayyed.dev", name: "Live" },
+			{ link: "https://openmaintainer.mustafasayyed.tech", name: "Live" },
 		],
 		githubLink: "https://github.com/mustafa-sayyed/OpenMaintainer",
 		description:
@@ -142,8 +142,8 @@ const projects = [
 		image: undefined as string | undefined,
 		imageAlt: "SnapShop app preview",
 		links: [
-			{ link: "https://snapshop.mustafasayyed.dev", name: "Live" },
-			{ link: "https://snapshop-admin.mustafasayyed.dev", name: "Admin" },
+			{ link: "https://snapshop.mustafasayyed.tech", name: "Live" },
+			{ link: "https://snapshop-admin.mustafasayyed.tech", name: "Admin" },
 		],
 		githubLink: "https://github.com/mustafa-sayyed/snapshop",
 		description:
@@ -187,7 +187,7 @@ function Projects() {
 						<article
 							key={project.name}
 							className={cn(
-								"overflow-hidden rounded-xl border border-border border-b-2 transition-colors",
+								"overflow-hidden rounded-xl border border-border border-b-4 transition-all hover:-translate-y-1.5 hover:shadow-[4px_5px_#fff] shadow-gray-200",
 								isOpen ? "bg-background" : "hover:bg-muted/40"
 							)}
 						>
