@@ -89,7 +89,7 @@ const projects = [
 	{
 		name: "OpenMaintainer",
 		image: "/projects/openmaintainer.png",
-		imageAlt: "OpenMaintainer dashboard preview",
+		imageAlt: "OpenMaintainer",
 		links: [
 			{ link: "https://openmaintainer.mustafasayyed.tech", name: "Live" },
 		],
@@ -114,7 +114,7 @@ const projects = [
 	{
 		name: "getissues",
 		image: "/projects/getissues.png",
-		imageAlt: "getissues app preview",
+		imageAlt: "getissues",
 		links: [{ link: "https://getissues.tech", name: "getissues.tech" }],
 		githubLink: "https://github.com/mustafa-sayyed/getissues",
 		description:
@@ -135,6 +135,32 @@ const projects = [
 			"Mastra AI",
 			"Docker",
 			"Turborepo",
+		],
+	},
+	{
+		name: "ilovesql",
+		image: "/projects/ilovesql.png",
+		imageAlt: "ilovesql",
+		links: [{ link: "https://ilovesql.mustafasayyed.tech", name: "ilovesql" }],
+		githubLink: "https://github.com/mustafa-sayyed/ilovesql",
+		description:
+			"ilovesql - a Postgres notebook in your browser",
+		highlights: [
+			"Interactive Local-first SQL notebook with live query execution and result visualization",
+			"No server required: runs entirely in the browser using WebAssembly and Web Workers",
+			"No Internet required: works offline with local storage and IndexedDB for storage",
+			"Supports Syntax Highlighting, Autocomplete, and Query History for a seamless SQL experience",
+		],
+		techStack: [
+			"TypeScript",
+			"React.js",
+			"TailwindCss",
+			"WebAssembly",
+			"Web Workers",
+			"PgLite",
+			"CodeMirror",
+			"Shadcn UI",
+			"Zustand",
 		],
 	},
 	{
